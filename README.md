@@ -1,6 +1,6 @@
 # GDSC TIST Machine Learning Bootcamp
 
-Python and Jupyter notebooks created for the GDSC TIST machine-learning bootcamp.
+Python and Jupyter notebook materials for the GDSC TIST machine-learning bootcamp.
 
 ## Notebooks
 
